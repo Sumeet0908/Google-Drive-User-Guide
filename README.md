@@ -6,6 +6,12 @@ A user documentation project created using **MadCap Flare 2026 R2**.
 
 This project provides a structured user guide for Google Drive, covering its essential features and common workflows. It is designed to help users understand the interface, manage files, organize content, and collaborate with others.
 
+## Live Documentation
+
+Explore the published Google Drive User Guide:
+
+**[Open Google Drive User Guide](https://sumeet0908.github.io/Google-Drive-User-Guide/)**
+
 ## Documentation Formats
 
 The repository contains two generated documentation outputs:
