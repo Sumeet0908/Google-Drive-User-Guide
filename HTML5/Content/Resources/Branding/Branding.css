@@ -1,0 +1,18 @@
+/*<meta />*/
+
+/* MadCap-Branding applanguage:Templates/Projects/Online & Print/Side Navigation and PDF/ */
+
+:root
+{
+	--Dark: #45494C;
+	--Darkest: #000000;
+	--Lightest: #FFFFFF;
+	--Medium: #A4AAAE;
+	--FontFamily: Arial, Avenir, Myriad;
+	--Primary: #191970;
+	--Secondary: #b0c4de;
+	--Light: #fff8dc;
+	--HeroImage: url('Hero-Image.png');
+	--LogoImagePrint: url('../GoogleDriveGuideLogo.svg');
+}
+
